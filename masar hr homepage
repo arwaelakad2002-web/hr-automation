@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MASAR HR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <h1>MASAR HR</h1>
+        <p>HR Automation System for Small and Medium Enterprises</p>
+        <div class="buttons">
+            <button>Login</button>
+            <button class="secondary">Get Started</button>
+        </div>
+    </header>
+
+    <section class="about">
+        <h2>About MASAR HR</h2>
+        <p>
+            MASAR HR is a web-based HR automation system designed to help small and medium enterprises
+            manage employee information, attendance, leave requests, and performance evaluations
+            efficiently and accurately.
+        </p>
+    </section>
+
+    <section class="features">
+        <h2>Key Features</h2>
+        <ul>
+            <li>Employee Management</li>
+            <li>Attendance Tracking</li>
+            <li>Leave Management</li>
+            <li>Performance Evaluation</li>
+            <li>Secure Login System</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>© 2025 MASAR HR – Graduation Project</p>
+    </footer>
+
+</body>
+</html>
